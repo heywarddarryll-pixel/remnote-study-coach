@@ -1,0 +1,14 @@
+{
+  "manifestVersion": 1,
+  "id": "darryll_study_coach",
+  "name": "Study Coach",
+  "author": "Darryll Heyward",
+  "repoUrl": "https://github.com/heywarddarryll-pixel/remnote-study-coach",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "theme": [],
+  "enableOnMobile": false,
+  "unlisted": true,
+  "description": "A Socratic study coach in the sidebar: it quizzes you on the Rem you have open, grades your answers, drills weak spots and turns your misses into flashcards.",
+  "requestNative": false,
+  "requiredScopes": [{ "type": "All", "level": "ReadCreateModify" }]
+}
